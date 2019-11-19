@@ -7,4 +7,4 @@ Un rectángulo gris y grandote
       <h1>Bootstrap Recetas de Yaya</h1>
       <p>Preguntada con agarimo.</p>
     </div>
-```> 
+```
